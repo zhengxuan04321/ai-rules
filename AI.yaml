@@ -1,0 +1,282 @@
+# NAME: AI
+# AUTHOR: custom (format by blackmatrix7/ios_rule_script)
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2026-12-02 23:37:14
+# DOMAIN: 11
+# DOMAIN-SUFFIX: 216
+# DOMAIN-KEYWORD: 1
+# TOTAL: 228
+# NOTE: 仅收录中国大陆以外的 AI 服务域名，不含 DeepSeek/Kimi/通义/豆包/文心 等境内外服务。
+payload:
+  # ---- OpenAI / ChatGPT / Sora ----
+  - DOMAIN-SUFFIX,openai.com
+  - DOMAIN-SUFFIX,chatgpt.com
+  - DOMAIN-SUFFIX,chat.com
+  - DOMAIN-SUFFIX,sora.com
+  - DOMAIN-SUFFIX,oaistatic.com
+  - DOMAIN-SUFFIX,oaiusercontent.com
+  - DOMAIN-SUFFIX,ai.com
+  - DOMAIN-SUFFIX,chatgpt.livekit.cloud
+  - DOMAIN-SUFFIX,host.livekit.cloud
+  - DOMAIN-SUFFIX,turn.livekit.cloud
+  - DOMAIN-SUFFIX,openaicom.imgix.net
+  - DOMAIN-SUFFIX,openaiapi-site.azureedge.net
+  - DOMAIN-SUFFIX,auth0.com
+  - DOMAIN-SUFFIX,identrust.com
+  - DOMAIN-SUFFIX,algolia.net
+  - DOMAIN-SUFFIX,featuregates.org
+  - DOMAIN-SUFFIX,intercom.io
+  - DOMAIN-SUFFIX,intercomcdn.com
+  - DOMAIN-SUFFIX,launchdarkly.com
+  - DOMAIN-SUFFIX,segment.io
+  - DOMAIN-SUFFIX,sentry.io
+  - DOMAIN-SUFFIX,stripe.com
+  - DOMAIN-SUFFIX,statsig.com
+  - DOMAIN-SUFFIX,events.statsigapi.net
+  - DOMAIN-SUFFIX,observeit.net
+  - DOMAIN-SUFFIX,client-api.arkoselabs.com
+  - DOMAIN-SUFFIX,production-openaicom-storage.azureedge.net
+  - DOMAIN-SUFFIX,openaicomproductionae4b.blob.core.windows.net
+  # ---- OpenAI 辅助域名（精确匹配） ----
+  - DOMAIN,browser-intake-datadoghq.com
+  - DOMAIN,openai-api.arkoselabs.com
+  - DOMAIN,chat.openai.com.cdn.cloudflare.net
+  - DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
+  - DOMAIN,static.cloudflareinsights.com
+  # ---- Anthropic / Claude ----
+  - DOMAIN-SUFFIX,anthropic.com
+  - DOMAIN-SUFFIX,claude.ai
+  - DOMAIN-SUFFIX,claude.com
+  - DOMAIN-SUFFIX,claudeusercontent.com
+  # ---- Anthropic 辅助域名（精确匹配） ----
+  - DOMAIN,servd-anthropic-website.b-cdn.net
+  - DOMAIN,cdn.usefathom.com
+  # ---- Google / Gemini / DeepMind ----
+  - DOMAIN-SUFFIX,gemini.google.com
+  - DOMAIN-SUFFIX,bard.google.com
+  - DOMAIN-SUFFIX,deepmind.com
+  - DOMAIN-SUFFIX,deepmind.google
+  - DOMAIN-SUFFIX,generativeai.google
+  - DOMAIN-SUFFIX,aistudio.google.com
+  - DOMAIN-SUFFIX,notebooklm.google.com
+  - DOMAIN-SUFFIX,jules.google.com
+  - DOMAIN-SUFFIX,labs.google
+  - DOMAIN-SUFFIX,ai.google
+  - DOMAIN-SUFFIX,proactivebackend-pa.googleapis.com
+  # ---- Google AI 接口（精确匹配） ----
+  - DOMAIN,ai.google.dev
+  - DOMAIN,generativelanguage.googleapis.com
+  - DOMAIN,makersuite.google.com
+  - DOMAIN,alkalimakersuite-pa.clients6.google.com
+  # ---- xAI / Grok ----
+  - DOMAIN-SUFFIX,x.ai
+  - DOMAIN-SUFFIX,grok.com
+  # ---- Meta AI / Llama ----
+  - DOMAIN-SUFFIX,meta.ai
+  - DOMAIN-SUFFIX,llama.com
+  - DOMAIN-SUFFIX,llama.ai
+  # ---- Mistral ----
+  - DOMAIN-SUFFIX,mistral.ai
+  # ---- Cohere ----
+  - DOMAIN-SUFFIX,cohere.com
+  - DOMAIN-SUFFIX,cohere.ai
+  # ---- Perplexity ----
+  - DOMAIN-SUFFIX,perplexity.ai
+  # ---- Midjourney ----
+  - DOMAIN-SUFFIX,midjourney.com
+  # ---- Stability AI ----
+  - DOMAIN-SUFFIX,stability.ai
+  - DOMAIN-SUFFIX,dreamstudio.ai
+  - DOMAIN-SUFFIX,clipdrop.co
+  # ---- Civitai ----
+  - DOMAIN-SUFFIX,civitai.com
+  # ---- Hugging Face ----
+  - DOMAIN-SUFFIX,huggingface.co
+  - DOMAIN-SUFFIX,hf.co
+  - DOMAIN-SUFFIX,hf.space
+  # ---- Replicate ----
+  - DOMAIN-SUFFIX,replicate.com
+  - DOMAIN-SUFFIX,replicate.delivery
+  # ---- Together AI ----
+  - DOMAIN-SUFFIX,together.ai
+  - DOMAIN-SUFFIX,together.xyz
+  # ---- Groq ----
+  - DOMAIN-SUFFIX,groq.com
+  # ---- OpenRouter ----
+  - DOMAIN-SUFFIX,openrouter.ai
+  # ---- Character.AI / 伴聊 ----
+  - DOMAIN-SUFFIX,character.ai
+  - DOMAIN-SUFFIX,replika.ai
+  - DOMAIN-SUFFIX,replika.com
+  - DOMAIN-SUFFIX,pi.ai
+  - DOMAIN-SUFFIX,chai.ml
+  # ---- Poe / You / Phind ----
+  - DOMAIN-SUFFIX,poe.com
+  - DOMAIN-SUFFIX,you.com
+  - DOMAIN-SUFFIX,phind.com
+  # ---- ElevenLabs / 语音合成 ----
+  - DOMAIN-SUFFIX,elevenlabs.io
+  - DOMAIN-SUFFIX,elevenlabs.com
+  - DOMAIN-SUFFIX,murf.ai
+  - DOMAIN-SUFFIX,play.ht
+  - DOMAIN-SUFFIX,resemble.ai
+  - DOMAIN-SUFFIX,cartesia.ai
+  - DOMAIN-SUFFIX,speechmatics.com
+  # ---- Suno / Udio 音乐生成 ----
+  - DOMAIN-SUFFIX,suno.com
+  - DOMAIN-SUFFIX,suno.ai
+  - DOMAIN-SUFFIX,udio.com
+  # ---- Runway / Pika / Luma 视频生成 ----
+  - DOMAIN-SUFFIX,runwayml.com
+  - DOMAIN-SUFFIX,pika.art
+  - DOMAIN-SUFFIX,lumalabs.ai
+  - DOMAIN-SUFFIX,haiper.ai
+  - DOMAIN-SUFFIX,genmo.ai
+  - DOMAIN-SUFFIX,moonvalley.ai
+  - DOMAIN-SUFFIX,higgsfield.ai
+  # ---- Leonardo / Ideogram / Recraft 绘图 ----
+  - DOMAIN-SUFFIX,leonardo.ai
+  - DOMAIN-SUFFIX,ideogram.ai
+  - DOMAIN-SUFFIX,recraft.ai
+  - DOMAIN-SUFFIX,krea.ai
+  - DOMAIN-SUFFIX,magnific.ai
+  # ---- FAL / Black Forest Labs ----
+  - DOMAIN-SUFFIX,fal.ai
+  - DOMAIN-SUFFIX,fal.run
+  - DOMAIN-SUFFIX,blackforestlabs.ai
+  - DOMAIN-SUFFIX,bfl.ai
+  # ---- Playground / NightCafe / Craiyon ----
+  - DOMAIN-SUFFIX,playground.com
+  - DOMAIN-SUFFIX,playgroundai.com
+  - DOMAIN-SUFFIX,nightcafe.studio
+  - DOMAIN-SUFFIX,artbreeder.com
+  - DOMAIN-SUFFIX,craiyon.com
+  - DOMAIN-SUFFIX,stablehorde.net
+  # ---- 图片处理 ----
+  - DOMAIN-SUFFIX,photoroom.com
+  - DOMAIN-SUFFIX,remove.bg
+  - DOMAIN-SUFFIX,cleanup.pictures
+  # ---- 视频剪辑 AI ----
+  - DOMAIN-SUFFIX,veed.io
+  - DOMAIN-SUFFIX,kapwing.com
+  - DOMAIN-SUFFIX,captions.ai
+  - DOMAIN-SUFFIX,opus.pro
+  - DOMAIN-SUFFIX,invideo.io
+  - DOMAIN-SUFFIX,pictory.ai
+  - DOMAIN-SUFFIX,fliki.ai
+  # ---- 数字人 / 口播 ----
+  - DOMAIN-SUFFIX,synthesia.io
+  - DOMAIN-SUFFIX,heygen.com
+  - DOMAIN-SUFFIX,d-id.com
+  - DOMAIN-SUFFIX,colossyan.com
+  - DOMAIN-SUFFIX,elai.io
+  # ---- 转写 / 会议助手 ----
+  - DOMAIN-SUFFIX,descript.com
+  - DOMAIN-SUFFIX,otter.ai
+  - DOMAIN-SUFFIX,fireflies.ai
+  - DOMAIN-SUFFIX,tldv.io
+  - DOMAIN-SUFFIX,fathom.video
+  - DOMAIN-SUFFIX,assemblyai.com
+  - DOMAIN-SUFFIX,deepgram.com
+  - DOMAIN-SUFFIX,rev.ai
+  # ---- 写作 / 翻译 ----
+  - DOMAIN-SUFFIX,grammarly.com
+  - DOMAIN-SUFFIX,grammarly.io
+  - DOMAIN-SUFFIX,deepl.com
+  - DOMAIN-SUFFIX,ai21.com
+  - DOMAIN-SUFFIX,writer.com
+  - DOMAIN-SUFFIX,jasper.ai
+  - DOMAIN-SUFFIX,copy.ai
+  - DOMAIN-SUFFIX,writesonic.com
+  - DOMAIN-SUFFIX,rytr.me
+  - DOMAIN-SUFFIX,sudowrite.com
+  # ---- 设计 / 演示 ----
+  - DOMAIN-SUFFIX,gamma.app
+  - DOMAIN-SUFFIX,tome.app
+  - DOMAIN-SUFFIX,beautiful.ai
+  - DOMAIN-SUFFIX,freepik.com
+  # ---- 推理算力 / 云 API ----
+  - DOMAIN-SUFFIX,hyperbolic.xyz
+  - DOMAIN-SUFFIX,novita.ai
+  - DOMAIN-SUFFIX,lambdalabs.com
+  - DOMAIN-SUFFIX,cerebras.ai
+  - DOMAIN-SUFFIX,sambanova.ai
+  - DOMAIN-SUFFIX,fireworks.ai
+  - DOMAIN-SUFFIX,deepinfra.com
+  - DOMAIN-SUFFIX,anyscale.com
+  - DOMAIN-SUFFIX,modal.com
+  - DOMAIN-SUFFIX,runpod.io
+  - DOMAIN-SUFFIX,vast.ai
+  - DOMAIN-SUFFIX,coreweave.com
+  - DOMAIN-SUFFIX,baseten.co
+  - DOMAIN-SUFFIX,lightning.ai
+  - DOMAIN-SUFFIX,h2o.ai
+  - DOMAIN-SUFFIX,datarobot.com
+  - DOMAIN-SUFFIX,dataiku.com
+  - DOMAIN-SUFFIX,watsonx.ai
+  # ---- MLOps / 标注 ----
+  - DOMAIN-SUFFIX,wandb.ai
+  - DOMAIN-SUFFIX,comet.com
+  - DOMAIN-SUFFIX,neptune.ai
+  - DOMAIN-SUFFIX,determined.ai
+  - DOMAIN-SUFFIX,scale.com
+  - DOMAIN-SUFFIX,labelbox.com
+  - DOMAIN-SUFFIX,langfuse.com
+  # ---- 向量 / 嵌入 ----
+  - DOMAIN-SUFFIX,voyageai.com
+  - DOMAIN-SUFFIX,jina.ai
+  - DOMAIN-SUFFIX,nomic.ai
+  - DOMAIN-SUFFIX,pinecone.io
+  - DOMAIN-SUFFIX,weaviate.io
+  - DOMAIN-SUFFIX,qdrant.tech
+  - DOMAIN-SUFFIX,trychroma.com
+  - DOMAIN-SUFFIX,zilliz.com
+  # ---- Agent / 编排框架 ----
+  - DOMAIN-SUFFIX,langchain.com
+  - DOMAIN-SUFFIX,llamaindex.ai
+  - DOMAIN-SUFFIX,crewai.com
+  - DOMAIN-SUFFIX,agpt.co
+  - DOMAIN-SUFFIX,n8n.io
+  - DOMAIN-SUFFIX,flowiseai.com
+  # ---- 应用生成 ----
+  - DOMAIN-SUFFIX,lovable.dev
+  - DOMAIN-SUFFIX,bolt.new
+  - DOMAIN-SUFFIX,v0.dev
+  - DOMAIN-SUFFIX,v0.app
+  # ---- AI 编程 ----
+  - DOMAIN-SUFFIX,cursor.com
+  - DOMAIN-SUFFIX,cursor.sh
+  - DOMAIN-SUFFIX,codeium.com
+  - DOMAIN-SUFFIX,windsurf.com
+  - DOMAIN-SUFFIX,tabnine.com
+  - DOMAIN-SUFFIX,replit.com
+  - DOMAIN-SUFFIX,sourcegraph.com
+  - DOMAIN-SUFFIX,copilot.com
+  - DOMAIN-SUFFIX,githubcopilot.com
+  - DOMAIN-SUFFIX,windsurf.ai
+  # ---- Microsoft Copilot ----
+  - DOMAIN-SUFFIX,copilot.microsoft.com
+  - DOMAIN-SUFFIX,sydney.bing.com
+  - DOMAIN-SUFFIX,edgeservices.bing.com
+  - DOMAIN-SUFFIX,r.bing.com
+  # ---- Azure OpenAI / 认知服务 ----
+  - DOMAIN-SUFFIX,openai.azure.com
+  - DOMAIN-SUFFIX,cognitiveservices.azure.com
+  # ---- 本地 / 开源推理 & 榜单 ----
+  - DOMAIN-SUFFIX,ollama.com
+  - DOMAIN-SUFFIX,ollama.ai
+  - DOMAIN-SUFFIX,lmstudio.ai
+  - DOMAIN-SUFFIX,jan.ai
+  - DOMAIN-SUFFIX,vllm.ai
+  - DOMAIN-SUFFIX,sglang.ai
+  - DOMAIN-SUFFIX,lmsys.org
+  - DOMAIN-SUFFIX,lmarena.ai
+  # ---- 其他平台 ----
+  - DOMAIN-SUFFIX,genspark.ai
+  - DOMAIN-SUFFIX,devin.ai
+  - DOMAIN-SUFFIX,cognition.ai
+  - DOMAIN-SUFFIX,kaggle.com
+  - DOMAIN-SUFFIX,databricks.com
+  - DOMAIN-SUFFIX,firefly.adobe.com
+  # ---- 兜底关键字 ----
+  - DOMAIN-KEYWORD,openai
